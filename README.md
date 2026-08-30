@@ -20,4 +20,4 @@ O projeto foi desenvolvido com o objetivo de praticar conceitos fundamentais de 
 
 # Demonstração
 
-Acesse o projeto:
+[🌐 Acessar o projeto](https://calculadora-de-gorjetas-sigma.vercel.app/)
