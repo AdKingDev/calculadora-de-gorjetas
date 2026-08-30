@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+body {
+    background: url('../images/background.jpg') center / cover, fixed, no-repeat;
+    backdrop-filter: blur(5px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container, main, .valores {
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    background: rgba(245, 244, 244, 0.425);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 20px;
+
+    box-shadow:0 8px 32px rgba(0, 0, 0, 0.35);
+
+    width: 90%;
+    max-width: 600px;
+    min-height: 350px;
+    text-shadow: 2px 2px 2px rgba(201, 201, 201, 0.829);
+}
+
+header {
+    height: 25%;
+}
+
+header > h1 {
+    text-align: center;
+    margin: 10px;
+}
+
+header > p {
+    margin: 15px;
+}
+
+main {
+    height: 67%;
+}
+
+.valores {
+    margin: 0 15px;
+}
+
+.valores > label {
+    margin-bottom: 8px;
+    font-size: 20px;
+}
+
+.valores > input {
+    height: 35px;
+    text-indent: 10px;
+    font-size: 15px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px solid rgb(145, 136, 136);
+}
+
+.botao {
+    background-color: rgb(106, 177, 106);
+    height: 40px;
+    color: white;
+    text-shadow: 2px 2px 2px black;
+    font-size: 20px;
+    margin: 0 15px;
+    border-radius: 5px;
+    border: 1px solid black;
+    transition: transform 0.2s ease;
+}
+.botao:hover {
+    background: rgb(50, 189, 50);
+}
+
+.botao:active {
+    transform: translateY(2px);
+}
+
+.resultado {
+    font-size: 20px;
+    margin: 10px 15px;
+    display: flex;
+    flex-direction: row;
+}
+
+footer {
+    height: 8%;
+}
+
+footer > p {
+    text-align: center;
+    padding-top: 5px;
+}
+
+footer > p > a {
+    text-decoration: none;
+    color: black;
+}
+
+footer > p > a:hover {
+    color: rgb(0, 0, 161);
+    text-decoration: underline;
+}

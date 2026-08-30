@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Gorjetas</title>
+
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="./assets/css/media-query.css">
+    <link rel="shortcut icon" href="./assets/images/favicon" type="image/x-icon">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Calculadora de Gorjetas</h1>
+            <p>Insira o valor da conta e a porcentagem da gorjeta para calcular o total.</p>
+        </header>
+
+        <main>
+            <span class="valores">
+                <label for="ivalor">Valor da fatura:</label>
+                <input type="number" id="ivalor" placeholder="Valor (R$) da conta">
+            </span>
+
+            <span class="valores">
+                <label for="ipercentual">Percentual de gorjeta:</label>
+                <input type="number"id="ipercentual" placeholder="Porcentagem (%) da gorjeta">
+            </span>
+
+            <button class="botao">
+                CALCULAR
+            </button>
+
+            <span class="resultado">
+                TOTAL: R$
+            </span>
+        </main>
+
+        <footer>
+            <p>Desenvolvido por <a href="https://www.linkedin.com/in/adrianojuniorodrigues/" target="_blank">Adriano Júnio</a></p>
+        </footer>
+    </div>
+ 
+    <script src="./assets/js/script.js"></script>
+</body>
+</html>

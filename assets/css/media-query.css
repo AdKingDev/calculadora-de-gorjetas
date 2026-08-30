@@ -1,0 +1,9 @@
+@media (max-width: 800px) {
+    body {
+        background: url("../images/phone-background.jpg") center / cover, fixed, no-repeat;
+    }
+
+    .container {
+        min-height: 430px;
+    }
+}
